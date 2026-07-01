@@ -113,7 +113,7 @@ else:
             "ENGINE": "django.db.backends.postgresql",
             "NAME": "smarteventdb",
             "USER": "postgres",
-            "PASSWORD": "160507",
+            "PASSWORD": "12345",
             "HOST": "localhost",
             "PORT": "5432",
         }
